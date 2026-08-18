@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Báo Điện Tử 24h</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #ffffff;
+            border-bottom: 3px solid #be123c;
+            padding: 15px 20px;
+        }
+
+        .header-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #be123c;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #be123c;
+        }
+
+        /* CONTAINER CHÍNH */
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 15px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .main-content {
+            flex: 2;
+        }
+
+        .sidebar {
+            flex: 1;
+        }
+
+        /* CARD BÀI BÁO */
+        .card {
+            background: #fff;
+            border-radius: 6px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .tag {
+            background: #be123c;
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 3px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .card-body h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card-body h2 a {
+            color: #111;
+            text-decoration: none;
+        }
+
+        .card-body h2 a:hover {
+            color: #be123c;
+        }
+
+        .meta {
+            font-size: 12px;
+            color: #777;
+            margin-bottom: 10px;
+        }
+
+        /* BÀI VIẾT PHỤ */
+        .sub-grid {
+            display: flex;
+            gap: 15px;
+        }
+
+        .sub-grid .card {
+            flex: 1;
+        }
+
+        .sub-grid h3 {
+            font-size: 15px;
+        }
+
+        /* SIDEBAR LIST */
+        .sidebar-box {
+            background: #fff;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .sidebar-title {
+            font-size: 16px;
+            border-bottom: 2px solid #be123c;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .sidebar-list {
+            list-style: none;
+        }
+
+        .sidebar-list li {
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .sidebar-list a {
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .sidebar-list a:hover {
+            color: #be123c;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE KHUYẾN NGHỊ MOBILE */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .sub-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">TINTUC24H</a>
+            <nav>
+                <a href="#">Trang chủ</a>
+                <a href="#">Thời sự</a>
+                <a href="#">Công nghệ</a>
+                <a href="#">Thể thao</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- NỘI DUNG CHÍNH -->
+        <div class="main-content">
+            
+            <!-- Bài nổi bật -->
+            <div class="card">
+                <svg width="600" height="250" viewBox="0 0 600 250" fill="#e2e8f0" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="600" height="250" fill="#cbd5e1"/>
+                    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="20" fill="#475569">Hình ảnh tin nổi bật (600x250)</text>
+                </svg>
+                <div class="card-body">
+                    <span class="tag">Thời sự</span>
+                    <h2><a href="#">Ra mắt công nghệ xử lý dữ liệu mới tối ưu hiệu năng trang web</a></h2>
+                    <div class="meta">Đăng ngày 18/08/2026 bởi Ban Biên Tập</div>
+                    <p>Giải pháp mới giúp tăng tốc độ tải trang lên gấp nhiều lần, tối ưu trải nghiệm đọc tin tức cho người dùng trên mọi thiết bị...</p>
+                </div>
+            </div>
+
+            <!-- Bài tin phụ -->
+            <div class="sub-grid">
+                <div class="card">
+                    <svg width="300" height="150" viewBox="0 0 300 150" fill="#e2e8f0" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="150" fill="#94a3b8"/>
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="14" fill="#ffffff">Ảnh Tin Phụ 1</text>
+                    </svg>
+                    <div class="card-body">
+                        <span class="tag">Công nghệ</span>
+                        <h3><a href="#">Xu hướng thiết kế web tối giản năm nay</a></h3>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <svg width="300" height="150" viewBox="0 0 300 150" fill="#e2e8f0" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="150" fill="#94a3b8"/>
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="14" fill="#ffffff">Ảnh Tin Phụ 2</text>
+                    </svg>
+                    <div class="card-body">
+                        <span class="tag">Thể thao</span>
+                        <h3><a href="#">Kết quả giải thi đấu bùng nổ tuần qua</a></h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CỘT BÊN -->
+        <div class="sidebar">
+            <div class="sidebar-box">
+                <h3 class="sidebar-title">TIN ĐỌC NHIỀU</h3>
+                <ul class="sidebar-list">
+                    <li><a href="#">1. Cập nhật tình hình thị trường mới nhất</a></li>
+                    <li><a href="#">2. Mẹo tối ưu hóa tốc độ tải trang web</a></li>
+                    <li><a href="#">3. Hướng dẫn deploy website nhanh trên Vercel</a></li>
+                    <li><a href="#">4. Các xu hướng công nghệ nổi bật hiện nay</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Trang Báo Điện Tử. Đã tối ưu hóa cho Vercel.</p>
+    </footer>
+
+</body>
+</html>
